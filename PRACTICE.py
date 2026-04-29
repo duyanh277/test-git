@@ -17,4 +17,5 @@ print(f'\nSV giỏi nhất: {sv_gioi["Ten"]} — TB: {sv_gioi["TB"]}')
 # 3. Lọc SV >= 7.0 — Boolean filter trong DataFrame
 print('\nSV có TB >= 7.0:')
 print(df[df['TB'] >= 7.0])
+print("duyanh dz")
 df.to_csv('.\\PYTHON BASIC\\diem.csv', index=False)  # Lưu DataFrame vào file CSV, không lưu chỉ số
